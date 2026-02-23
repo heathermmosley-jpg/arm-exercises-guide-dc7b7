@@ -19,7 +19,7 @@ export default function Pricing() {
         description: 'Perfect for individual seniors',
         icon: Heart,
         features: [
-          '10 illustrated shoulder exercises',
+          '10 illustrated arm exercises',
           'Step-by-step instructions',
           'Safety precautions guide',
           'PDF download',
@@ -35,8 +35,8 @@ export default function Pricing() {
         description: 'Complete wellness package',
         icon: Zap,
         features: [
-          '10 shoulder exercises',
-          'Bonus exercises (neck, back, hip)',
+          '10 arm exercises',
+          'Bonus exercises (back, core, flexibility)',
           'Printable workout logs',
           'Progress tracking templates',
           'Email support and tips',
@@ -52,7 +52,7 @@ export default function Pricing() {
         description: 'For clinics and institutions',
         icon: CheckCircle,
         features: [
-          '10 illustrated shoulder exercises',
+          '10 illustrated arm exercises',
           'Professional-grade PDF',
           'Institutional use rights',
           'Bulk printing license',
@@ -71,7 +71,7 @@ export default function Pricing() {
         description: 'Perfect for individual seniors',
         icon: Heart,
         features: [
-          '10 illustrated shoulder exercises',
+          '10 illustrated arm exercises',
           'Step-by-step instructions',
           'Safety precautions guide',
           'PDF download',
@@ -87,8 +87,8 @@ export default function Pricing() {
         description: 'Complete wellness package',
         icon: Zap,
         features: [
-          '10 shoulder exercises',
-          'Bonus exercises (neck, back, hip)',
+          '10 arm exercises',
+          'Bonus exercises (back, core, flexibility)',
           'Printable workout logs',
           'Progress tracking templates',
           'Monthly new exercises',
@@ -104,7 +104,7 @@ export default function Pricing() {
         description: 'For clinics and institutions',
         icon: CheckCircle,
         features: [
-          '10 illustrated shoulder exercises',
+          '10 illustrated arm exercises',
           'Professional-grade PDF',
           'Institutional use rights',
           'Bulk printing license',
